@@ -1,0 +1,4 @@
+service_level,first_attempts,failed_first_attempts,failure_rate_pct
+same_day,1285,418,32.53
+next_day,3175,522,16.44
+standard,4540,635,13.99
